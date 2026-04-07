@@ -155,6 +155,74 @@
   </div>
 </div>
 
+<!-- ===== WORLD MAP ===== -->
+<section class="world-map-section">
+  <h2>Three Stories. Three Continents. One Human Experience.</h2>
+  <p class="map-subtitle">Each character's journey begins in a different corner of the world — but their stories are connected.</p>
+
+  <div class="world-map-wrapper">
+    <img
+      src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/World_map_blank_without_borders.svg/1280px-World_map_blank_without_borders.svg.png"
+      alt="World map showing the three settings of Refugee: Hamburg Germany (Josef, 1939), Cuba (Isabel, 1994), and Syria (Mahmoud, 2015)"
+      loading="lazy"
+    >
+
+    <!--
+      Marker positions calculated from equirectangular projection:
+      x% = (longitude + 180) / 360 * 100
+      y% = (90 - latitude) / 180 * 100
+
+      Hamburg, Germany  → 10.0°E, 53.6°N → left:52.8%, top:20.2%
+      Havana, Cuba      → 82.4°W, 23.1°N → left:27.1%, top:37.2%
+      Aleppo, Syria     → 37.2°E, 36.2°N → left:60.3%, top:29.9%
+    -->
+
+    <!-- Josef: Hamburg, Germany -->
+    <div class="map-marker" style="left: 52.8%; top: 20.2%;">
+      <div class="map-pin josef-pin"></div>
+      <div class="map-label josef-label">
+        Josef
+        <span>Hamburg, Germany · 1939</span>
+      </div>
+    </div>
+
+    <!-- Isabel: Havana, Cuba -->
+    <div class="map-marker" style="left: 27.1%; top: 37.2%;">
+      <div class="map-pin isabel-pin"></div>
+      <div class="map-label isabel-label">
+        Isabel
+        <span>Havana, Cuba · 1994</span>
+      </div>
+    </div>
+
+    <!-- Mahmoud: Aleppo, Syria -->
+    <div class="map-marker" style="left: 60.3%; top: 29.9%;">
+      <div class="map-pin mahmoud-pin"></div>
+      <div class="map-label mahmoud-label">
+        Mahmoud
+        <span>Aleppo, Syria · 2015</span>
+      </div>
+    </div>
+
+  </div><!-- end .world-map-wrapper -->
+
+  <div class="map-legend">
+    <div class="legend-item">
+      <div class="legend-dot josef-pin"></div>
+      <span>Josef — Nazi Germany &amp; the MS St. Louis</span>
+    </div>
+    <div class="legend-item">
+      <div class="legend-dot isabel-pin"></div>
+      <span>Isabel — Cuba &amp; the Balsero Crisis</span>
+    </div>
+    <div class="legend-item">
+      <div class="legend-dot mahmoud-pin"></div>
+      <span>Mahmoud — Syria &amp; the European Refugee Crisis</span>
+    </div>
+  </div>
+
+</section>
+
 <!-- ===== WHY THIS BOOK ===== -->
 <section class="why-book-section">
   <div class="why-book-inner">
