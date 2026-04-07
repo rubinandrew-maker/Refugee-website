@@ -1097,6 +1097,74 @@ footer a {
 }
 
 /* ============================================
+   PRIMARY SOURCE IMAGES
+   ============================================ */
+
+.primary-source {
+  margin: 1.75rem 0;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+}
+
+.primary-source img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.primary-source figcaption {
+  padding: 0.65rem 1rem;
+  background: #1a1a1a;
+  color: #ccc;
+  font-size: 0.78rem;
+  line-height: 1.55;
+}
+
+.primary-source figcaption strong {
+  color: #e8e8e8;
+  display: block;
+  margin-bottom: 0.2rem;
+  font-size: 0.8rem;
+}
+
+.primary-source figcaption .image-credit {
+  color: #888;
+  font-style: italic;
+  font-size: 0.72rem;
+  margin-top: 0.2rem;
+  display: block;
+}
+
+.source-label {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.55rem;
+  border-radius: 2px;
+  margin-bottom: 0.5rem;
+  color: #fff;
+}
+
+.source-label.josef-bg   { background: var(--josef); }
+.source-label.isabel-bg  { background: var(--isabel); }
+.source-label.mahmoud-bg { background: var(--mahmoud); }
+.source-label.dark-bg    { background: #333; }
+
+.image-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 1.75rem 0;
+}
+
+.image-pair .primary-source {
+  margin: 0;
+}
+
+/* ============================================
    RESPONSIVE
    ============================================ */
 
@@ -1110,6 +1178,10 @@ footer a {
   }
 
   .distinction-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .image-pair {
     grid-template-columns: 1fr;
   }
 
